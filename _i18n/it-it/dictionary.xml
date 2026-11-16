@@ -981,12 +981,10 @@
   <block id="3849da8702f93c4c73b8b2d18d7d3b4d" category="list-text">Seleziona *Macchine virtuali*.</block>
   <block id="2e91c6382e139b4d3b0307917725df9c" category="list-text">Visualizza le informazioni sulle macchine virtuali.</block>
   <block id="e149f52ef3987c9798fc0b5e92f0d94c" category="doc">Migra le applicazioni su un altro sito con NetApp Disaster Recovery</block>
-  <block id="c1845ff7083c49cb3022e9cb477f265b" category="summary">NetApp Disaster Recovery è un servizio di disaster recovery basato su cloud che automatizza i flussi di lavoro di disaster recovery.  È possibile monitorare tutti i processi di disaster recovery e determinarne l'avanzamento.</block>
   <block id="45b443b335251cfe162de8423d5b2021" category="doc">Monitorare i lavori di NetApp Disaster Recovery</block>
   <block id="b2885babde6f690716af50f947f38fa4" category="list-text">Dal menu, seleziona *Monitoraggio lavori*.</block>
   <block id="19a2cef623f0e702dd97e37e1bddd114" category="list-text">Per aggiornare le informazioni, seleziona *Aggiorna*.</block>
   <block id="24391a0c4e58147fa07febdb32887a1a" category="section-title">Annullare un lavoro</block>
-  <block id="860b70267867fe6caf0f4adfd247b3e2" category="list-text">Dalla barra di navigazione sinistra NetApp Console , selezionare *Protezione* &gt; *Disaster recovery*.</block>
   <block id="49e474835558193a9bed54c7dadf777e" category="paragraph">Il lavoro deve essere nello stato "In corso" o "In coda".</block>
   <block id="5542a31575b0db973ecf1e27638145e5" category="doc">Replica le applicazioni su un altro sito con NetApp Disaster Recovery</block>
   <block id="4fcb591c27b70823ff71112c0db6af4f" category="summary">Esaminare i report sul disaster recovery può aiutarti ad analizzare la tua preparazione al disaster recovery.  I report predefiniti includono un riepilogo dei failover e dei failback, dettagli sulla replica su tutti i siti e dettagli sui lavori dell'anno precedente.</block>
@@ -1841,7 +1839,6 @@
   <block id="3e323562bd488e4cbd90a025b9424181" category="section-title">08 giugno 2026</block>
   <block id="0926e17414694f3b4201b416c6c4a6ca" category="paragraph">Version 4.3.4</block>
   <block id="f5fa15f6901bb980064f0a1e081fbfb7" category="list-text">Nella pagina Test failover, scegli lo snapshot per il test failover: seleziona **Crea snapshot ora** oppure **Seleziona** per scegliere uno snapshot esistente. Se scegli **Seleziona**, scegli lo snapshot esistente.</block>
-  <block id="e363882b79ccd237ac1f4dd679c679c2" category="paragraph">È possibile annullare un'attività in corso o in coda se è bloccata o per dare priorità a un'operazione in sospeso.</block>
   <block id="caf5841d5a0afa8a150bf6da9c22fc2f" category="list-text">Nel menu a tendina del carico di lavoro, imposta il filtro su *Kubernetes*.</block>
   <block id="86839797735bfc02dea42929601e887a" category="list-text">Nella finestra Impostazioni, modifica i campi secondo necessità.</block>
   <block id="83cfc8bb47b46515d41842fa32fa608b" category="list-text">Per personalizzare la pianificazione del rilevamento, seleziona la casella *Abilita rilevamento pianificato*. Seleziona la data di inizio del rilevamento e l'intervallo di rilevamento in ore e minuti.</block>
@@ -1906,7 +1903,6 @@
   <block id="f45e2c030a4c208e00f685932255a3ca" category="paragraph">Per visualizzare i dettagli del piano di replica, seleziona *Visualizza tutti i piani di replica*.</block>
   <block id="c829e7823834805c5cfdbad004224956" category="list-text">Consulta *Avvisi e attività recenti* per vedere le attività e gli avvisi eseguiti più di recente e i relativi stati. Seleziona *Visualizza tutte le attività* per vedere tutte le attività.</block>
   <block id="cb616e9285bb30b93344966fddafd029" category="list-text">Esamina lo *Stato di rilevamento e protezione* per vedere il numero di carichi di lavoro rilevati e una ripartizione numerica tra carichi di lavoro protetti e non protetti, suddivisi per tipologia. Puoi anche vedere la capacità totale rilevata di tutti i carichi di lavoro e dei carichi di lavoro per tipologia.</block>
-  <block id="69ebf4461fc9429dbfcd7813c2832c6a" category="list-text">Seleziona il menu Azioni, quindi **Annulla job**.</block>
   <block id="c6f5d2645082be603586c7fcecedd01e" category="doc">Crea report in NetApp Disaster Recovery</block>
   <block id="466b68043567b88303b6c00217b4aeb5" category="paragraph">Il link per scaricare il report è valido per sei ore dopo che lo generi.</block>
   <block id="c5cbff21ca879b1c12f07a2c7ced7d25" category="list-text">Accedi al <block ref="3127a7e60ca42a30e72a85e6e4e87658" category="inline-link-macro-rx"></block>.</block>
@@ -2834,4 +2830,15 @@
   <block id="67582bf168c69167e5196885e4690704" category="paragraph">Se scegli *Elimina*, seleziona gli snapshot o i metadati associati da eliminare insieme al piano di replica: *Elimina snapshot primari*, *Elimina snapshot secondari* oppure *Elimina metadati degli snapshot*. Nella casella di testo, immetti "delete" per confermare l'operazione, quindi seleziona *Elimina*.</block>
   <block id="8f16177ab00235f59e48b3f88600dc4e" category="sidebar">Il disaster recovery nel cloud è un modo resiliente e conveniente per proteggere i carichi di lavoro da interruzioni del sito ed eventi di danneggiamento dei dati (ad esempio, ransomware). Con NetApp Disaster Recovery, puoi proteggere i tuoi carichi di lavoro VMware e Kubernetes on-premises in esecuzione su storage ONTAP replicandoli in un sito di disaster recovery, come un altro sito on-premises o, per i carichi di lavoro VMware, un data center VMware software-defined in un cloud pubblico.</block>
   <block id="ca3da73b82227265cf5cad362eba88f9" category="sidebar">Con NetApp Disaster Recovery, puoi replicare i carichi di lavoro VMware e Kubernetes locali in esecuzione su storage ONTAP in un sito di disaster recovery.</block>
+  <block id="a022cebca1f841a4a75654f3e54a623b" category="doc">Miglioramento del monitoraggio dei job durante la riesecuzione dei job</block>
+  <block id="c5473f86ef99f2b81306aec2f780c239" category="paragraph">Se riesegui determinate operazioni non riuscite, annullate o scadute, NetApp Disaster Recovery ora registra queste operazioni come nuovi job e identifica l'utente che ha avviato l'azione. In precedenza, Disaster Recovery elencava i nuovi job sotto il job iniziale. Questo miglioramento crea un audit trail più visibile per i job in Disaster Recovery, a condizione che la richiesta non sia stata oscurata. Si applica solo ai job di rilevamento, risincronizzazione, conformità, protezione, piano di replica e conservazione dei backup. Le operazioni di failback, failover e migrazione rieseguite non vengono elencate come nuovi job. Solo il job più recente in una catena di riesecuzioni è idoneo e al massimo puoi accodare una sola riesecuzione dietro a un job in esecuzione.</block>
+  <block id="85aac6cb5b462503919fc861b656a1fa" category="inline-link-macro">Monitora i job in Disaster Recovery</block>
+  <block id="762e29bb52300aa24d22073f79b3d226" category="paragraph">Per ulteriori informazioni, vedi <block ref="23d16b59790b4ad5fc943f7449cf33c5" category="inline-link-macro-rx"></block>.</block>
+  <block id="e370f8f4d5db9e4f93257ac02adddec3" category="section-title">09 novembre 2026</block>
+  <block id="6c6def1e063357d2dbcb737904433f45" category="paragraph">Version 4.3.9</block>
+  <block id="6c0cf6e0bcdd11f211b4e682480a409b" category="summary">Monitora i processi in NetApp Disaster Recovery per visualizzarne la cronologia, controllare le operazioni degli utenti e tenere traccia di operazioni potenzialmente problematiche o scadute.</block>
+  <block id="a0b10368604904a36461ecb27e11a658" category="section-title">Informazioni sul monitoraggio dei processi</block>
+  <block id="8dec9ccdd6e1ed3c94d0a2f1aa6d21a8" category="paragraph">Se riesegui un job di rilevamento, risincronizzazione, conformità, protezione, piano di replica o conservazione dei backup non riuscito, annullato o scaduto per timeout, Disaster Recovery registra la riesecuzione come un nuovo job e registra l'utente che l'ha avviata, così puoi vedere chi ha eseguito ogni azione. Le riesecuzioni delle operazioni di failback, failover e migrazione sono elencate sotto il job originale e l'utente che ha avviato la riesecuzione non è elencato.</block>
+  <block id="f93bdc0664253a11e5d06cbc704f8d85" category="paragraph">Puoi annullare un'attività in corso o in coda se è bloccata o se devi dare priorità a un'operazione in sospeso.</block>
+  <block id="d89601481d21a5b4c57d9d0c59bcbce3" category="list-text">Seleziona il menu delle azioni, quindi seleziona **Annulla job**.</block>
 </blocks>

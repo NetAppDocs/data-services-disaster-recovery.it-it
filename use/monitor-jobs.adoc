@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
 keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
-summary: 'NetApp Disaster Recovery è un servizio di disaster recovery basato su cloud che automatizza i flussi di lavoro di disaster recovery.  È possibile monitorare tutti i processi di disaster recovery e determinarne l"avanzamento.' 
+summary: Monitora i processi in NetApp Disaster Recovery per visualizzarne la cronologia, controllare le operazioni degli utenti e tenere traccia di operazioni potenzialmente problematiche o scadute. 
 ---
 = Monitorare i lavori di NetApp Disaster Recovery
 :hardbreaks:
@@ -13,6 +13,13 @@ summary: 'NetApp Disaster Recovery è un servizio di disaster recovery basato su
 
 [role="lead"]
 Monitora i job di NetApp Disaster Recovery per visualizzarne la cronologia, lo stato e i dettagli. Monitorare lo stato e l'avanzamento dei job ti permette di individuare operazioni fallite o bloccate prima che compromettano la prontezza al ripristino.
+
+
+
+[[about-job-monitoring]]
+== Informazioni sul monitoraggio dei processi
+
+Se riesegui un job di rilevamento, risincronizzazione, conformità, protezione, piano di replica o conservazione dei backup non riuscito, annullato o scaduto per timeout, Disaster Recovery registra la riesecuzione come un nuovo job e registra l'utente che l'ha avviata, così puoi vedere chi ha eseguito ogni azione. Le riesecuzioni delle operazioni di failback, failover e migrazione sono elencate sotto il job originale e l'utente che ha avviato la riesecuzione non è elencato.
 
 
 
@@ -39,16 +46,16 @@ TIP: Quando rivedi i dettagli di un'attività, Disaster Recovery mostra l'utente
 [[cancel-a-job]]
 == Annullare un lavoro
 
-È possibile annullare un'attività in corso o in coda se è bloccata o per dare priorità a un'operazione in sospeso.
+Puoi annullare un'attività in corso o in coda se è bloccata o se devi dare priorità a un'operazione in sospeso.
 
 *Ruolo della console NetApp richiesto* Per eseguire questa attività è necessario il ruolo di Super amministratore, Amministratore del ripristino di emergenza, Amministratore del failover del ripristino di emergenza o Amministratore dell'applicazione di ripristino di emergenza. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["Scopri di più sui ruoli utente e sulle autorizzazioni in NetApp Disaster Recovery"^]. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Scopri di più sui ruoli di accesso NetApp Console per tutti i servizi"^].
 
 .Passi
-. Dalla barra di navigazione sinistra NetApp Console , selezionare *Protezione* > *Disaster recovery*.
+. Dal menu di navigazione a sinistra NetApp Console , selezionare *Protezione* > *Disaster recovery*.
 . Dal menu, seleziona *Monitoraggio lavori*.
 . Nella pagina di monitoraggio dei job, annota l'ID del job che vuoi annullare.
 +
 Il lavoro deve essere nello stato "In corso" o "In coda".
 
-. Seleziona il menu Azioni, quindi **Annulla job**.
+. Seleziona il menu delle azioni, quindi seleziona **Annulla job**.
 
