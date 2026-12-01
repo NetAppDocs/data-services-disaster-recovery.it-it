@@ -109,6 +109,9 @@ Il processo di failover prevede le seguenti operazioni. Le operazioni che si rif
 
 
 
+NOTE: Per i carichi di lavoro VMware, l'indirizzo MAC (Media Access Control) della VM di origine viene mantenuto durante il failover e il failback.
+
+
 TIP: Per i carichi di lavoro VMware, dopo l'avvio del failover, puoi vedere le VM ripristinate nel vCenter del sito di disaster recovery (VM, reti e datastore). Per impostazione predefinita, le VM vengono ripristinate nella cartella Workload.
 
 [role="tabbed-block"]

@@ -2886,4 +2886,5 @@
   <block id="3303dccb394959021ffcec8b49d1bf9a" category="list-text">Inserisci un *Nome* per AppVault.</block>
   <block id="94ec453f75ccc735a44d8738e14718e4" category="list-text">Per le implementazioni di NetApp Console, seleziona il *Console agent* a cui deve connettersi AppVault. Per NetApp Console local, non è richiesto alcun *Console agent*.</block>
   <block id="f3d976799ce3c0991c9700c16f76085e" category="list-text">Per le implementazioni di NetApp Console, seleziona il *Console agent* a cui deve connettersi AppVault.</block>
+  <block id="5a333e095a922b58c4ae93e0731a100b" category="admonition">Per i carichi di lavoro VMware, l'indirizzo MAC (Media Access Control) della VM di origine viene mantenuto durante il failover e il failback.</block>
 </blocks>
