@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
-keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
+keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor 
 summary: Monitora i processi in NetApp Disaster Recovery per visualizzarne la cronologia, controllare le operazioni degli utenti e tenere traccia di operazioni potenzialmente problematiche o scadute. 
 ---
 = Monitorare i lavori di NetApp Disaster Recovery
@@ -19,7 +19,7 @@ Monitora i job di NetApp Disaster Recovery per visualizzarne la cronologia, lo s
 [[about-job-monitoring]]
 == Informazioni sul monitoraggio dei processi
 
-Se riesegui un job di rilevamento, risincronizzazione, conformità, protezione, piano di replica o conservazione dei backup non riuscito, annullato o scaduto per timeout, Disaster Recovery registra la riesecuzione come un nuovo job e registra l'utente che l'ha avviata, così puoi vedere chi ha eseguito ogni azione. Le riesecuzioni delle operazioni di failback, failover e migrazione sono elencate sotto il job originale e l'utente che ha avviato la riesecuzione non è elencato.
+Se riesegui un job di rilevamento, risincronizzazione, conformità, protezione, piano di replica o conservazione dei backup non riuscito, annullato o scaduto, Disaster Recovery registra la riesecuzione come un nuovo job. Per le richieste che non sono state oscurate, il job identifica l'utente che ha avviato la riesecuzione, così puoi vedere chi ha eseguito l'azione. Le riesecuzioni delle operazioni di failback, failover e migrazione sono elencate nel job originale e l'utente che ha avviato la riesecuzione non è elencato.
 
 
 

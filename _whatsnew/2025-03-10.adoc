@@ -24,4 +24,4 @@ Per ulteriori informazioni sulla configurazione generale del proxy nella NetApp 
 
 Puoi interrompere la prova gratuita in qualsiasi momento oppure attendere la sua scadenza.
 
-Vedere https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial["Termina la prova gratuita"] .
+Vedi https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial["Termina la prova gratuita"].

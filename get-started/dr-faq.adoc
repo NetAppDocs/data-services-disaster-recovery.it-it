@@ -36,14 +36,15 @@ Disaster Recovery supporta i seguenti obiettivi di protezione:
 * VMware Cloud (VMC) su AWS con Amazon FSx for NetApp ONTAP
 
 
+Per NetApp Console, Disaster Recovery supporta configurazioni on-premises e cloud. Per NetApp Console local, Disaster Recovery supporta solo configurazioni da on-premises a on-premises.
+
 .Quali tipi di datastore sono supportati da Disaster Recovery?
 Per i carichi di lavoro VMware, Disaster Recovery supporta i seguenti tipi di datastore:
 
 * Archivi dati NFS ospitati su volumi FlexVol ONTAP residenti su cluster ONTAP
 * Datastore del file system della macchina virtuale VMware vSphere (VMFS) che utilizzano il protocollo iSCSI o FC
+* Per i carichi di lavoro Kubernetes, Disaster Recovery protegge i volumi persistenti forniti tramite NetApp Trident su storage ONTAP.
 
-
-Per i carichi di lavoro Kubernetes, Disaster Recovery protegge i volumi persistenti forniti tramite NetApp Trident su storage ONTAP.
 
 
 
@@ -51,12 +52,13 @@ Per i carichi di lavoro Kubernetes, Disaster Recovery protegge i volumi persiste
 == Licenze e costi
 
 .Quali opzioni di licenza sono disponibili per il Disaster Recovery?
-Disaster Recovery offre le seguenti opzioni di licenza:
+Disaster Recovery supporta due opzioni di licenza:
 
-* Prova gratuita di 30 giorni (durante la prova non sono previsti limiti di capacità)
-* Un abbonamento pay-as-you-go (PAYGO) con Amazon Web Services (AWS) Marketplace, Azure Marketplace o Google Cloud Marketplace
-* Porta la tua licenza (BYOL), che è un NetApp License File (NLF) che ottieni dal tuo NetApp sales representative e attivi utilizzando il numero di serie della licenza nella NetApp Console
+* Un abbonamento pay-as-you-go (PAYGO) da un marketplace di hyperscaler, disponibile solo per le implementazioni di NetApp Console.
+* Porta la tua licenza (BYOL), che è un NetApp License File (NLF) che ottieni dal tuo rappresentante commerciale NetApp e attivi utilizzando il numero di serie della licenza in NetApp Console. Le licenze BYOL sono necessarie per le implementazioni locali di NetApp Console. Sono disponibili anche per le implementazioni di NetApp Console.
 
+
+Disaster Recovery offre inoltre una prova gratuita di 30 giorni. Durante il periodo di prova non vengono imposti limiti di capacità.
 
 I costi per il disaster recovery si basano sulla capacità utilizzata dei datastore nel sito di origine quando è presente almeno una VM o una risorsa Kubernetes con un piano di replica.
 
@@ -74,14 +76,16 @@ Puoi acquistare una licenza o abbonarti in qualsiasi momento e non ti verrà add
 == Ambienti e infrastrutture supportati
 
 .Quali topologie di infrastruttura supporta il Disaster Recovery?
-Disaster Recovery supporta le seguenti topologie:
+Il ripristino di emergenza nelle implementazioni di NetApp Console supporta le seguenti topologie:
 
-* Disaster recovery ibrido basato su cloud che replica un datacenter VMware più ONTAP on-premises su un'infrastruttura di disaster recovery AWS basata su VMware Cloud on AWS o Amazon Elastic VMware Service (EVS) e Amazon FSx for NetApp ONTAP
-* Disaster recovery in cloud privato che replica un'infrastruttura VMware più ONTAP vCenter su un'altra infrastruttura VMware più ONTAP vCenter
-* Cloud DR che replica un'infrastruttura di disaster recovery AWS basata su VMware Cloud on AWS o EVS su un'altra infrastruttura di disaster recovery basata su AWS utilizzando FSx for NetApp ONTAP
-* Disaster recovery ibrido che replica un datacenter VMware più ONTAP on-premises in un'infrastruttura di disaster recovery di Google Cloud basata su Google Cloud VMware Engine e Google Cloud NetApp Volumes
-* Disaster recovery da Kubernetes a Kubernetes tra cluster utilizzando lo storage ONTAP gestito da Trident
+* Disaster recovery ibrido nel cloud che replica un data center VMware più ONTAP on-premises in un'infrastruttura AWS di disaster recovery basata su VMware Cloud on AWS o Amazon Elastic VMware Service (EVS) e Amazon FSx for NetApp ONTAP
+* Disaster recovery del cloud privato che replica un VMware on-premises più ONTAP vCenter in un altro VMware on-premises più ONTAP vCenter
+* Disaster recovery nel cloud che replica un'infrastruttura DR AWS basata su VMware Cloud on AWS o EVS in un'altra infrastruttura DR basata su AWS utilizzando FSx for NetApp ONTAP
+* Disaster recovery ibrido nel cloud che replica un data center on-premises VMware più ONTAP in un'infrastruttura DR di Google Cloud basata su Google Cloud VMware Engine e Google Cloud NetApp Volumes
+* Disaster Kubernetes-to-Kubernetes tra cluster che utilizzano lo storage ONTAP gestito da Trident
 
+
+Per NetApp Console local, Disaster Recovery supporta solo il disaster recovery da on-premises a on-premises.
 
 
 
@@ -105,6 +109,9 @@ Per l'elenco completo, vedi link:dr-prerequisites.html["Prerequisiti per il disa
 Un agente Console è un componente software che consente a NetApp Console di comunicare con il tuo storage ONTAP e con i cluster VMware vCenter o i cluster Kubernetes. È necessario perché Disaster Recovery funzioni correttamente. L'agente risiede nella tua rete privata (in un data center on-premises o in un cloud VPC) e comunica con le tue istanze di storage ONTAP e con i cluster vCenter o i cluster Kubernetes.
 
 Per il disaster recovery da on-premises a on-premises, installa l'agente Console on-premises nel sito di disaster recovery. Per il disaster recovery da on-premises ad AWS, installa l'agente Console per AWS nella tua AWS VPC. Sia il cluster vCenter di origine che quello di destinazione, oppure i cluster Kubernetes, devono utilizzare lo stesso agente Console. Disaster Recovery funziona solo con la distribuzione dell'agente in modalità standard.
+
+
+NOTE: Per le distribuzioni locali di NetApp Console non è necessario alcun agente Console.
 
 .Di cosa ha bisogno un cluster Kubernetes prima di poter essere protetto?
 Ogni cluster Kubernetes deve avere NetApp Trident installato, un backend ONTAP e una classe di storage configurati, e i CRD e il controller per gli snapshot di volume installati. Le applicazioni devono usare volumi persistenti forniti tramite la classe di storage Trident. Quando aggiungi un cluster Kubernetes come sito, Disaster Recovery ti guida nell’installazione e nella registrazione di Trident Protect su quel cluster. Vedi link:task-kubernetes-requirements.html["Requisiti del cluster Kubernetes per il Disaster Recovery"] per i comandi passo-passo e i controlli di verifica.
